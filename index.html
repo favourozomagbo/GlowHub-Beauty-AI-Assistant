@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GlowHub Beauty</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container min-vh-100 d-flex justify-content-center align-items-center">
+
+        <div class="card shadow chat-container">
+
+            <!-- Chat Header -->
+            <div class="card-header text-center bg-purple text-white py-3">
+                <h4 class="mb-1">GlowHub Beauty ✨</h4>
+                <small>How can we help you today?</small>
+            </div>
+
+            <!-- Chat Messages -->
+            <div class="card-body chat-box" id="chatBox">
+
+                <div class="d-flex mb-3">
+                    <div class="bot-message p-3 rounded">
+                        Hi! 👋 Welcome to GlowHub Beauty.
+                        What can I help you with today?
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Message Input -->
+            <div class="card-footer bg-white">
+
+                <div class="input-group">
+
+                    <input
+                        type="text"
+                        id="messageInput"
+                        class="form-control"
+                        placeholder="Type your message..."
+                    >
+
+                    <button
+                        id="sendButton"
+                        class="btn btn-purple"
+                    >
+                        Send
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
